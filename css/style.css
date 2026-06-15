@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playwrite+AU+VIC+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* https://grabient.com/HQDgbA7ANMCcDMYYQKwCZkEYAMz7xhABYDg1MiY0JMqwNc1htZKjhMRYg */
+
+background: linear-gradient(90deg, #ffffff 0.000%, #ffffd7 16.667%, #ffff9c 33.333%, #ffff64 50.000%, #ffd233 66.667%, #ff9f0c 83.333%, #ff7300 100.000%);
+}
+
+.grid-products{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,  minmax(250px,1fr));
+    gap: 1.5rem;
+}
+.card{
+    width: 100%;
+    border: 15px solid rgb(215, 112, 8);
+    border-radius: 5px;
+    box-shadow: 0 0 20px#ff6a00;
+}
+#categorias{
+    background-color:#ff9f0c
+}
+
+
+.card div {
+    padding: 15px;
+}
+.card img {
+    max-width: 100%;
+    max-height: 300px; 
+    height: auto;
+    width: auto;
+}
+
+.form-group {
+    width: 100%;
+    padding: 7px 0;
+    border: none;
+    background-color: transparent;
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    width: 100%;
+    height: 100%;
+
+}
+.card {
+    background: url(../img/papel.webp);
+    width: 100%;
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns:  1fr 3fr;
+    grid-template-rows: 10vh;
+    
+}
+label {
+    display: inline-block;
+}
+select{
+    width: 100%;
+}
